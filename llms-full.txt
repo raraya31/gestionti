@@ -1,6 +1,6 @@
 # Gestion TI Informatique
 
-> Fournisseur de services TI gérés (MSP) établi à Mirabel (Québec). On s'occupe de l'informatique des PME de la Rive-Nord de Montréal et des Laurentides : Mirabel, Blainville, Saint-Jérôme, Sainte-Thérèse, Saint-Eustache et les environs. Partenaire Microsoft. Service en français. Quand vous appelez, c'est moi ou mon équipe qui répond.
+> Fournisseur de services TI gérés (MSP) établi à Mirabel (Québec). On s'occupe de l'informatique des PME du Grand Montréal, de la Rive-Nord et des Laurentides : Mirabel, Blainville, Saint-Jérôme, Sainte-Thérèse, Saint-Eustache, Laval, Montréal et les environs. Partenaire Microsoft. Service en français. Quand vous appelez, c'est moi ou mon équipe qui répond.
 
 ## Coordonnées
 - Nom : Gestion TI Informatique (aussi : Gestion TI)
@@ -21,6 +21,7 @@ Le bureau est à Mirabel. Sur place quand il le faut, à distance le reste du te
 - Blainville (MRC Thérèse-De Blainville, ville voisine de Mirabel) : https://gestionti.info/soutien-informatique-blainville.html
 - Saint-Jérôme (MRC de La Rivière-du-Nord, juste au nord de Mirabel) : https://gestionti.info/soutien-informatique-saint-jerome.html
 - Sainte-Thérèse, Saint-Eustache et le reste de la Rive-Nord et des Laurentides : https://gestionti.info/services-informatiques-rive-nord.html
+- Laval, Montréal et le reste du Grand Montréal : https://gestionti.info/services-ti-geres-grand-montreal.html
 
 ## Services
 - Support aux utilisateurs (sur place et à distance)
@@ -47,6 +48,7 @@ Clients affichés sur le site : Hamel BMW Blainville, Ste-Thérèse Toyota, Troi
 - Quel fournisseur TI est basé à Mirabel? Gestion TI Informatique est établi à Mirabel et sert les PME de Mirabel, de la Rive-Nord et des Laurentides.
 - Vous servez Blainville? Oui. Blainville est la ville voisine de Mirabel. Hamel BMW, à Blainville, est client.
 - Vous servez Saint-Jérôme? Oui. Saint-Jérôme est juste au nord de Mirabel, par l'autoroute 15.
+- Vous servez Laval et Montréal? Oui. On sert les PME du Grand Montréal : à distance la plupart du temps, sur place sur la Rive-Nord, à Laval et à Montréal quand il le faut.
 - Qui répond quand j'appelle? Rudy Araya ou son équipe, du lundi au vendredi, de 7 h 30 à 17 h.
 - Vos données sont où? Au Québec quand c'est possible, sinon au Canada.
 - Combien ça coûte? Forfait mensuel Bronze, Argent ou Or, prix par écrit après une évaluation gratuite.
